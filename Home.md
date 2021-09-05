@@ -1,1 +1,6 @@
-Google Hardware Product Sprint：Team 2
+# [G sensor：ADXL203EB（& MCP3008）](https://github.com/5j54d93/Google-HPS/tree/main/acceleration)
+# [Air quality sensor：SGP30 TVOC/eCO2 Gas Sensor](https://github.com/5j54d93/Google-HPS/tree/main/air_quality)
+# [Watering：Bump](https://github.com/5j54d93/Google-HPS/tree/main/bump)
+# [Noise：Buzzer](https://github.com/5j54d93/Google-HPS/tree/main/buzzer)
+# [Light sensor：APDS9960](https://github.com/5j54d93/Google-HPS/tree/main/light)
+# [Temperature & Humidity sensor：SHT31-D](https://github.com/5j54d93/Google-HPS/tree/main/temperature_humidity)
